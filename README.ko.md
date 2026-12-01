@@ -15,7 +15,7 @@
 ![zero dependencies](https://img.shields.io/badge/core-zero%20dependencies-blue)
 ![languages](https://img.shields.io/badge/languages-KO%20%C2%B7%20EN%20%C2%B7%20JA%20%C2%B7%20ZH%20%2B%20NER-8A2BE2)
 
-[English](README.md) · **한국어**
+[English](README.md) · **한국어** · [📝 제작기 (블로그)](https://min-1225.github.io/project/veil-skill/)
 
 </div>
 
@@ -212,6 +212,7 @@ node veil/scripts/eval.mjs eval/holdout-v1   # 독립 평가셋으로 정밀도�
 ## 만든 사람
 
 **Veil은 [@min-1225](https://github.com/min-1225)가 만들고 관리합니다** (리드 개발자·메인테이너).
+첫 커밋부터 평가셋까지의 제작 과정은 [블로그 글](https://min-1225.github.io/project/veil-skill/)에 정리했습니다.
 
 Veil은 TRACEGATE 팀이 코드게이트 2026 AI 스타트업 해커톤에서 만든 개인정보 보호 회의록 에이전트 **VeilNote**에서 출발했습니다 ([팀 원본](https://github.com/TRACEGATE/hackathon_2026), [포트폴리오 미러](https://github.com/min-1225/Hackathon-CodeGate-2026)). 탐지·토큰화 엔진을 그곳에서 가져와 이 스킬에 맞게 확장했습니다.
 

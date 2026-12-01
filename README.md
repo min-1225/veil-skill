@@ -15,7 +15,7 @@ lets Claude work on the masked text, then restores the originals on your machine
 ![zero dependencies](https://img.shields.io/badge/core-zero%20dependencies-blue)
 ![languages](https://img.shields.io/badge/languages-KO%20%C2%B7%20EN%20%C2%B7%20JA%20%C2%B7%20ZH%20%2B%20NER-8A2BE2)
 
-**English** · [한국어](README.ko.md)
+**English** · [한국어](README.ko.md) · [📝 Making-of blog post (Korean)](https://min-1225.github.io/project/veil-skill/)
 
 </div>
 
@@ -212,6 +212,7 @@ node veil/scripts/eval.mjs eval/holdout-v1   # precision / recall on the held-ou
 ## Maintainer & team
 
 **Veil is created and maintained by [@min-1225](https://github.com/min-1225)** (lead developer and maintainer).
+How it was built, from the first commit to the benchmark, is written up on the [blog](https://min-1225.github.io/project/veil-skill/) (Korean).
 
 Veil grew out of **VeilNote**, a privacy-preserving meeting agent built by team TRACEGATE at the CodeGate 2026 AI startup hackathon ([team repo](https://github.com/TRACEGATE/hackathon_2026), [portfolio mirror](https://github.com/min-1225/Hackathon-CodeGate-2026)). The detection and tokenizer engine started there and was extended for this skill.
 
